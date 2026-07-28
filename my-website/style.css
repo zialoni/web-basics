@@ -1,0 +1,56 @@
+/* General page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: navy;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+/* Single images */
+
+.image {
+    width: 400px;
+    border: 3px solid black;
+    border-radius: 8px;
+}
+
+/* All images inside layouts */
+
+.one-column img,
+.two-column img,
+.three-column img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* One Column */
+
+.one-column {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+/* Two Columns */
+
+.two-column {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* Three Columns */
+
+.three-column {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
